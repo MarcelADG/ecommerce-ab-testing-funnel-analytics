@@ -7,4 +7,3 @@ __MACOSX/
 data/processed/ab_user_level.csv
 data/processed/funnel_events.csv
 outputs/ecommerce_ab_testing.sqlite
-*.twbr

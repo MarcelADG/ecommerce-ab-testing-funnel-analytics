@@ -46,7 +46,9 @@ The mirror is used only to avoid storing private Kaggle credentials. The README 
 
 ## Important Data Limitation
 
-The Kaggle file contains experiment assignment, conversion outcome, ad exposure count, and timing fields. It does **not** contain e-commerce funnel events, revenue, device, channel, region, customer type, or campaign metadata. Those fields are created by `scripts/prepare_ab_test_project.py` as a deterministic synthetic augmentation layer and are flagged in the processed files with:
+The Kaggle file contains experiment assignment, conversion outcome, ad exposure count, and timing fields. It does **not** contain e-commerce funnel events, revenue, device, channel, region, customer type, or campaign metadata.
+
+Those fields are created by `scripts/prepare_ab_test_project.py` as a deterministic synthetic augmentation layer and are flagged in the processed files with:
 
 ```text
 augmentation_flag = synthetic_ecommerce_layer_v2
