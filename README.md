@@ -4,7 +4,8 @@ May 2026
 
 ## Project Objective
 
-This project analyzes an e-commerce advertising A/B test to determine whether the treatment ad experience improved conversion performance versus a PSA control. The workflow combines Python data preparation, statistical testing, SQL analysis, and a Tableau dashboard for funnel diagnostics, segment performance, experiment results, and business recommendations.
+This project analyzes an e-commerce advertising A/B test to determine whether the treatment ad experience improved conversion performance versus a PSA control.
+The workflow combines Python data preparation, statistical testing, SQL analysis, and a Tableau dashboard for funnel diagnostics, segment performance, experiment results, and business recommendations.
 
 The core business question:
 
@@ -115,7 +116,8 @@ The dashboard design includes:
 - AOV and validation checks
 - recommendation panel with synthetic-data caveat
 
-Tableau workbook status: `tableau/ecommerce_ab_testing_dashboard.twbx` is static, not data-backed. It does not contain datasource-backed Tableau worksheets or live CSV connections. The processed CSVs, SQL outputs, screenshot, and dashboard build guide are included so the dashboard can be rebuilt as a fully data-driven Tableau workbook.
+The included Tableau workbook is a static presentation workbook that mirrors the final dashboard design.
+The underlying analysis is reproducible through the Python and SQL pipeline, and the processed CSV outputs can be used to rebuild the dashboard as a fully data-backed Tableau workbook.
 
 ## Reproduce the Processed Data
 
@@ -209,4 +211,5 @@ These paths are listed in `.gitignore`. If you want to version the full local ar
 
 ## Business Recommendation
 
-Roll out the ad treatment if media costs remain below estimated incremental value. The treatment produced a statistically significant conversion lift of +0.77 percentage points versus control, with an estimated incremental revenue impact of $367.6K under the documented e-commerce augmentation assumptions.
+Roll out the ad treatment if media costs remain below estimated incremental value.
+The treatment produced a statistically significant conversion lift of +0.77 percentage points versus control, with an estimated incremental revenue impact of $367.6K under the documented e-commerce augmentation assumptions.
