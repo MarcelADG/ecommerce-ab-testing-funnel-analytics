@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+__MACOSX/
+
+# Large generated artifacts. Regenerate locally with the scripts in README.md.
+data/processed/ab_user_level.csv
+data/processed/funnel_events.csv
+outputs/ecommerce_ab_testing.sqlite

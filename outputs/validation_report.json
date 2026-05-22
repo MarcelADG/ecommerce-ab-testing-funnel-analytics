@@ -1,0 +1,58 @@
+{
+  "raw_rows_loaded": 588101,
+  "clean_user_rows": 588101,
+  "skipped_rows": 0,
+  "duplicate_user_rows_removed": 0,
+  "duplicate_user_group_conflicts": 0,
+  "missing_value_counts": {},
+  "purchase_order_count": 14843,
+  "revenue_q1": 57.92,
+  "revenue_q3": 105.95,
+  "revenue_iqr": 48.03,
+  "revenue_upper_outlier_fence": 178.0,
+  "revenue_outlier_count": 490,
+  "revenue_outlier_rate_among_purchases": 0.033012,
+  "is_revenue_definition": "1 when order_value > 0; otherwise 0",
+  "sample_ratio_mismatch": {
+    "expected_treatment_share": 0.96,
+    "expected_control_share": 0.04,
+    "observed_treatment_users": 564577,
+    "observed_control_users": 23524,
+    "observed_treatment_share": 0.960000068015528,
+    "observed_control_share": 0.039999931984472055,
+    "srm_chi_square": 7.084950828432072e-08,
+    "srm_p_value": 0.9997876225135022,
+    "srm_flag": 0
+  },
+  "statistical_test": {
+    "absolute_lift": 0.007692453192201517,
+    "relative_lift": 0.43085064022225833,
+    "z_stat": 7.3700781265454145,
+    "p_value": 1.7053025658242404e-13,
+    "ci_low": 0.00595090043017032,
+    "ci_high": 0.009434005954232714
+  },
+  "synthetic_augmentation": {
+    "version": "synthetic_ecommerce_layer_v2",
+    "fields_added": [
+      "device",
+      "channel",
+      "region",
+      "customer_type",
+      "campaign",
+      "funnel stages",
+      "order_value",
+      "revenue_per_user",
+      "aov",
+      "is_revenue"
+    ],
+    "source_fields_preserved": [
+      "user_id",
+      "test_group_raw",
+      "converted",
+      "total_ads",
+      "most_ads_day",
+      "most_ads_hour"
+    ]
+  }
+}

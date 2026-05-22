@@ -1,0 +1,1121 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<workbook locale='en_US' source-build='0.0.0 (0000.0.0.0)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <style-theme name='smooth' />
+  <datasources>
+  </datasources>
+  <dashboards>
+    <dashboard name='E-Commerce A/B Testing Dashboard'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run>E-Commerce A/B Testing &amp; Funnel Analytics</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style>
+        <style-rule element='dashboard'>
+          <format attr='background-color' value='#F7F8FA' />
+        </style-rule>
+      </style>
+      <size maxheight='850' maxwidth='1200' minheight='850' minwidth='1200' />
+      <zones>
+        <zone h='100000' id='1' type='layout-basic' w='100000' x='0' y='0'>
+          <zone h='100000' id='2' type='empty' w='100000' x='0' y='0'>
+            <zone-style>
+              <format attr='background-color' value='#F7F8FA' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='8300' id='3' type='empty' w='96000' x='2000' y='1800'>
+            <zone-style>
+              <format attr='background-color' value='#F7F8FA' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='7000' id='4' type='text' w='93000' x='2600' y='2450'>
+            <formatted-text>
+              <run fontsize='21' bold='true' fontcolor='#111827'>E-Commerce A/B Testing &amp; Funnel Analytics
+</run>
+              <run fontsize='11' fontcolor='#475569'>Did the ad treatment improve conversion and revenue outcomes versus PSA control?</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='14500' id='5' type='empty' w='18000' x='2000' y='11800'>
+            <zone-style>
+              <format attr='background-color' value='#FFFFFF' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='2600' id='6' type='text' w='15500' x='3000' y='13200'>
+            <formatted-text>
+              <run fontsize='8' bold='true' fontcolor='#475569'>USERS</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='5000' id='7' type='text' w='15500' x='3000' y='16300'>
+            <formatted-text>
+              <run fontsize='24' bold='true' fontcolor='#111827'>588,101</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='2600' id='8' type='text' w='15500' x='3000' y='22100'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>Total experiment users</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='14500' id='9' type='empty' w='18000' x='21500' y='11800'>
+            <zone-style>
+              <format attr='background-color' value='#FFFFFF' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='2600' id='10' type='text' w='15500' x='22500' y='13200'>
+            <formatted-text>
+              <run fontsize='8' bold='true' fontcolor='#475569'>TREATMENT CVR</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='5000' id='11' type='text' w='15500' x='22500' y='16300'>
+            <formatted-text>
+              <run fontsize='24' bold='true' fontcolor='#111827'>2.55%</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='2600' id='12' type='text' w='15500' x='22500' y='22100'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>Control: 1.79%</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='14500' id='13' type='empty' w='18000' x='41000' y='11800'>
+            <zone-style>
+              <format attr='background-color' value='#FFFFFF' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='2600' id='14' type='text' w='15500' x='42000' y='13200'>
+            <formatted-text>
+              <run fontsize='8' bold='true' fontcolor='#475569'>LIFT</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='5000' id='15' type='text' w='15500' x='42000' y='16300'>
+            <formatted-text>
+              <run fontsize='24' bold='true' fontcolor='#111827'>+0.77 pp</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='2600' id='16' type='text' w='15500' x='42000' y='22100'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>Treatment vs control</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='14500' id='17' type='empty' w='18000' x='60500' y='11800'>
+            <zone-style>
+              <format attr='background-color' value='#FFFFFF' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='2600' id='18' type='text' w='15500' x='61500' y='13200'>
+            <formatted-text>
+              <run fontsize='8' bold='true' fontcolor='#475569'>P-VALUE</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='5000' id='19' type='text' w='15500' x='61500' y='16300'>
+            <formatted-text>
+              <run fontsize='24' bold='true' fontcolor='#111827'>&lt; 0.001</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='2600' id='20' type='text' w='15500' x='61500' y='22100'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>Two-proportion z-test</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='14500' id='21' type='empty' w='18000' x='80000' y='11800'>
+            <zone-style>
+              <format attr='background-color' value='#FFFFFF' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='2600' id='22' type='text' w='15500' x='81000' y='13200'>
+            <formatted-text>
+              <run fontsize='8' bold='true' fontcolor='#475569'>REVENUE IMPACT</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='5000' id='23' type='text' w='15500' x='81000' y='16300'>
+            <formatted-text>
+              <run fontsize='24' bold='true' fontcolor='#111827'>$367.6K</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='2600' id='24' type='text' w='15500' x='81000' y='22100'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>Estimated incremental revenue</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='32500' id='25' type='empty' w='63000' x='2000' y='29200'>
+            <zone-style>
+              <format attr='background-color' value='#FFFFFF' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='32500' id='26' type='empty' w='31000' x='67000' y='29200'>
+            <zone-style>
+              <format attr='background-color' value='#FFFFFF' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='3000' id='27' type='text' w='30000' x='3300' y='31200'>
+            <formatted-text>
+              <run fontsize='13' bold='true' fontcolor='#111827'>Funnel Completion by Variant</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='3000' id='28' type='text' w='25000' x='68500' y='31200'>
+            <formatted-text>
+              <run fontsize='13' bold='true' fontcolor='#111827'>Recommendation</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='2200' id='29' type='text' w='12500' x='3400' y='36200'>
+            <formatted-text>
+              <run fontsize='9' fontcolor='#475569'>Session Start</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='700' id='30' type='empty' w='41000' x='17000' y='36400'>
+            <zone-style>
+              <format attr='background-color' value='#EEF2F7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='700' id='31' type='empty' w='41000' x='17000' y='36400'>
+            <zone-style>
+              <format attr='background-color' value='#2F80B7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='32' type='text' w='7000' x='58600' y='36050'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#111827'>564,577</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='550' id='33' type='empty' w='41000' x='17000' y='37500'>
+            <zone-style>
+              <format attr='background-color' value='#F3F4F6' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='550' id='34' type='empty' w='1708' x='17000' y='37500'>
+            <zone-style>
+              <format attr='background-color' value='#B9AEAA' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='35' type='text' w='7000' x='19308' y='37150'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>23,524</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='2200' id='36' type='text' w='12500' x='3400' y='40700'>
+            <formatted-text>
+              <run fontsize='9' fontcolor='#475569'>Product View</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='700' id='37' type='empty' w='41000' x='17000' y='40900'>
+            <zone-style>
+              <format attr='background-color' value='#EEF2F7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='700' id='38' type='empty' w='28785' x='17000' y='40900'>
+            <zone-style>
+              <format attr='background-color' value='#2F80B7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='39' type='text' w='7000' x='46385' y='40550'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#111827'>396,381</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='550' id='40' type='empty' w='41000' x='17000' y='42000'>
+            <zone-style>
+              <format attr='background-color' value='#F3F4F6' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='550' id='41' type='empty' w='1158' x='17000' y='42000'>
+            <zone-style>
+              <format attr='background-color' value='#B9AEAA' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='42' type='text' w='7000' x='18758' y='41650'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>15,953</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='2200' id='43' type='text' w='12500' x='3400' y='45200'>
+            <formatted-text>
+              <run fontsize='9' fontcolor='#475569'>Add to Cart</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='700' id='44' type='empty' w='41000' x='17000' y='45400'>
+            <zone-style>
+              <format attr='background-color' value='#EEF2F7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='700' id='45' type='empty' w='8936' x='17000' y='45400'>
+            <zone-style>
+              <format attr='background-color' value='#2F80B7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='46' type='text' w='7000' x='26536' y='45050'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#111827'>123,060</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='550' id='47' type='empty' w='41000' x='17000' y='46500'>
+            <zone-style>
+              <format attr='background-color' value='#F3F4F6' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='550' id='48' type='empty' w='650' x='17000' y='46500'>
+            <zone-style>
+              <format attr='background-color' value='#B9AEAA' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='49' type='text' w='7000' x='18250' y='46150'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>4,544</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='2200' id='50' type='text' w='12500' x='3400' y='49700'>
+            <formatted-text>
+              <run fontsize='9' fontcolor='#475569'>Checkout</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='700' id='51' type='empty' w='41000' x='17000' y='49900'>
+            <zone-style>
+              <format attr='background-color' value='#EEF2F7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='700' id='52' type='empty' w='4689' x='17000' y='49900'>
+            <zone-style>
+              <format attr='background-color' value='#2F80B7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='53' type='text' w='7000' x='22289' y='49550'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#111827'>64,578</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='550' id='54' type='empty' w='41000' x='17000' y='51000'>
+            <zone-style>
+              <format attr='background-color' value='#F3F4F6' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='550' id='55' type='empty' w='650' x='17000' y='51000'>
+            <zone-style>
+              <format attr='background-color' value='#B9AEAA' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='56' type='text' w='7000' x='18250' y='50650'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>2,310</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='2200' id='57' type='text' w='12500' x='3400' y='54200'>
+            <formatted-text>
+              <run fontsize='9' fontcolor='#475569'>Purchase</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='700' id='58' type='empty' w='41000' x='17000' y='54400'>
+            <zone-style>
+              <format attr='background-color' value='#EEF2F7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='700' id='59' type='empty' w='1047' x='17000' y='54400'>
+            <zone-style>
+              <format attr='background-color' value='#2F80B7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='60' type='text' w='7000' x='18647' y='54050'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#111827'>14,423</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='550' id='61' type='empty' w='41000' x='17000' y='55500'>
+            <zone-style>
+              <format attr='background-color' value='#F3F4F6' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='550' id='62' type='empty' w='650' x='17000' y='55500'>
+            <zone-style>
+              <format attr='background-color' value='#B9AEAA' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='63' type='text' w='7000' x='18250' y='55150'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>420</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='900' id='64' type='empty' w='900' x='3400' y='58000'>
+            <zone-style>
+              <format attr='background-color' value='#2F80B7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1500' id='65' type='text' w='9000' x='4600' y='57700'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>Treatment</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='900' id='66' type='empty' w='900' x='14000' y='58000'>
+            <zone-style>
+              <format attr='background-color' value='#B9AEAA' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1500' id='67' type='text' w='9000' x='15200' y='57700'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>Control</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='24400' id='68' type='text' w='27500' x='68500' y='35600'>
+            <formatted-text>
+              <run fontsize='9' bold='true' fontcolor='#047857'>Recommendation: Roll out the ad treatment if media costs remain below estimated incremental value.
+
+</run>
+              <run fontsize='9' fontcolor='#334155'>Why: Treatment CVR was 2.55% vs. 1.79% control, a +0.77 percentage-point lift. The result is statistically significant with p-value &lt; 0.001.
+
+</run>
+              <run fontsize='9' fontcolor='#475569'>Note: Original A/B assignment, exposure, and conversion data come from Kaggle. Funnel, segment, and revenue fields are documented synthetic e-commerce augmentations.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='30000' id='69' type='empty' w='47000' x='2000' y='65000'>
+            <zone-style>
+              <format attr='background-color' value='#FFFFFF' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='30000' id='70' type='empty' w='23000' x='51000' y='65000'>
+            <zone-style>
+              <format attr='background-color' value='#FFFFFF' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='30000' id='71' type='empty' w='22000' x='76000' y='65000'>
+            <zone-style>
+              <format attr='background-color' value='#FFFFFF' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='solid' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='3000' id='72' type='text' w='32000' x='3300' y='67100'>
+            <formatted-text>
+              <run fontsize='13' bold='true' fontcolor='#111827'>Segment Conversion Performance</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='3000' id='73' type='text' w='18000' x='52500' y='67100'>
+            <formatted-text>
+              <run fontsize='13' bold='true' fontcolor='#111827'>Revenue per Visitor</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='3000' id='74' type='text' w='18000' x='77500' y='67100'>
+            <formatted-text>
+              <run fontsize='13' bold='true' fontcolor='#111827'>AOV &amp; Validation Checks</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='2200' id='75' type='text' w='7500' x='3300' y='71900'>
+            <formatted-text>
+              <run fontsize='9' fontcolor='#334155'>Desktop</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='750' id='76' type='empty' w='25000' x='12000' y='72200'>
+            <zone-style>
+              <format attr='background-color' value='#EEF2F7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='750' id='77' type='empty' w='20000' x='12000' y='72200'>
+            <zone-style>
+              <format attr='background-color' value='#2F80B7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='78' type='text' w='6000' x='32500' y='71950'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#111827'>2.60%</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='650' id='79' type='empty' w='25000' x='12000' y='73300'>
+            <zone-style>
+              <format attr='background-color' value='#F3F4F6' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='650' id='80' type='empty' w='13182' x='12000' y='73300'>
+            <zone-style>
+              <format attr='background-color' value='#B9AEAA' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='81' type='text' w='6000' x='25682' y='72980'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>1.71%</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='2200' id='82' type='text' w='7500' x='3300' y='77100'>
+            <formatted-text>
+              <run fontsize='9' fontcolor='#334155'>Mobile</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='750' id='83' type='empty' w='25000' x='12000' y='77400'>
+            <zone-style>
+              <format attr='background-color' value='#EEF2F7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='750' id='84' type='empty' w='19528' x='12000' y='77400'>
+            <zone-style>
+              <format attr='background-color' value='#2F80B7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='85' type='text' w='6000' x='32028' y='77150'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#111827'>2.53%</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='650' id='86' type='empty' w='25000' x='12000' y='78500'>
+            <zone-style>
+              <format attr='background-color' value='#F3F4F6' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='650' id='87' type='empty' w='14693' x='12000' y='78500'>
+            <zone-style>
+              <format attr='background-color' value='#B9AEAA' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='88' type='text' w='6000' x='27193' y='78180'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>1.91%</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='2200' id='89' type='text' w='7500' x='3300' y='82300'>
+            <formatted-text>
+              <run fontsize='9' fontcolor='#334155'>Tablet</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='750' id='90' type='empty' w='25000' x='12000' y='82600'>
+            <zone-style>
+              <format attr='background-color' value='#EEF2F7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='750' id='91' type='empty' w='19367' x='12000' y='82600'>
+            <zone-style>
+              <format attr='background-color' value='#2F80B7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='92' type='text' w='6000' x='31867' y='82350'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#111827'>2.51%</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='650' id='93' type='empty' w='25000' x='12000' y='83700'>
+            <zone-style>
+              <format attr='background-color' value='#F3F4F6' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='650' id='94' type='empty' w='9987' x='12000' y='83700'>
+            <zone-style>
+              <format attr='background-color' value='#B9AEAA' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1400' id='95' type='text' w='6000' x='22487' y='83380'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>1.30%</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='2500' id='96' type='text' w='41000' x='3300' y='91000'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#475569'>Treatment outperforms control across desktop, mobile, and tablet segments.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='6559' id='97' type='empty' w='4200' x='55500' y='81441'>
+            <zone-style>
+              <format attr='background-color' value='#B9AEAA' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1800' id='98' type='text' w='6500' x='54700' y='79241'>
+            <formatted-text>
+              <run fontsize='9' bold='true' fontcolor='#111827'>$1.51</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='1600' id='99' type='text' w='6500' x='55000' y='89200'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>Control</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='9600' id='100' type='empty' w='4200' x='64000' y='78400'>
+            <zone-style>
+              <format attr='background-color' value='#2F80B7' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='1800' id='101' type='text' w='6500' x='63200' y='76200'>
+            <formatted-text>
+              <run fontsize='9' bold='true' fontcolor='#111827'>$2.21</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='1600' id='102' type='text' w='6500' x='63500' y='89200'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#64748B'>Treatment</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='1' id='103' type='empty' w='17000' x='53500' y='88000'>
+            <zone-style>
+              <format attr='background-color' value='#E5E7EB' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='5000' id='104' type='text' w='18000' x='77500' y='72500'>
+            <formatted-text>
+              <run fontsize='11' bold='true' fontcolor='#374151'>Control AOV
+$84.64</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='5000' id='105' type='text' w='18000' x='77500' y='79000'>
+            <formatted-text>
+              <run fontsize='11' bold='true' fontcolor='#374151'>Treatment AOV
+$86.70</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+          <zone h='1' id='106' type='empty' w='17500' x='77500' y='85500'>
+            <zone-style>
+              <format attr='background-color' value='#E5E7EB' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+            </zone-style>
+          </zone>
+          <zone h='8200' id='107' type='text' w='18000' x='77500' y='86400'>
+            <formatted-text>
+              <run fontsize='8' fontcolor='#475569'>Validation: no duplicate users;
+revenue flag matches
+positive revenue.</run>
+            </formatted-text>
+            <zone-style>
+              <format attr='background-color' value='#00000000' />
+              <format attr='border-color' value='#E5E7EB' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='1' />
+              <format attr='margin' value='0' />
+            </zone-style>
+          </zone>
+        </zone>
+      </zones>
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='dashboard' maximized='true' name='E-Commerce A/B Testing Dashboard'>
+      <viewpoints />
+      <active id='-1' />
+    </window>
+  </windows>
+</workbook>

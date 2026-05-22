@@ -1,0 +1,2 @@
+experiment_id,control_users,treatment_users,control_conversions,treatment_conversions,control_conversion_rate,treatment_conversion_rate,absolute_lift,relative_lift,ci_low,ci_high,z_stat,p_value,control_aov,treatment_aov,control_rpv,treatment_rpv,estimated_incremental_conversions,estimated_incremental_revenue,srm_p_value,srm_flag
+EXP-ECOM-AB-001,23524,564577,420,14423,0.017854,0.025547,0.007692,0.430851,0.005951,0.009434,7.3701,1.7053025658242404e-13,84.64,86.7,1.51,2.21,4342.98,367589.8,0.9997876225135022,0

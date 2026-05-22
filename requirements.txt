@@ -1,0 +1,7 @@
+# The core pipeline uses only the Python standard library.
+# Python 3.10+ is recommended.
+
+# Optional packages for ad hoc notebook exploration:
+# pandas>=2.0
+# scipy>=1.10
+# matplotlib>=3.7
